@@ -87,9 +87,18 @@ frappe.views.CalendarView = class CalendarView extends frappe.views.ListView {
 
 	get required_libs() {
 		return [
-			'assets/frappe/js/lib/fullcalendar/fullcalendar.min.css',
-			'assets/frappe/js/lib/fullcalendar/fullcalendar.min.js',
+			// 'assets/frappe/js/lib/fullcalendar/fullcalendar.min.css',
+			// 'assets/frappe/js/lib/fullcalendar/fullcalendar.min.js',
+			// 'assets/frappe/js/lib/fullcalendar/locale-all.js'
+
+			"/assets/s1erp_utils/css/fullcalendar.min.css",
+			"/assets/s1erp_utils/css/scheduler.min.css",
+
+			"/assets/s1erp_utils/js/fullcalendar.min.js",
+			"/assets/s1erp_utils/js/scheduler.min.js",
+
 			'assets/frappe/js/lib/fullcalendar/locale-all.js'
+			
 		];
 	}
 };
